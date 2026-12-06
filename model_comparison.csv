@@ -1,3 +1,4 @@
-Model,Accuracy,Precision (macro),Recall (macro),F1-score (macro)
-Logistic Regression,0.9333,0.9333,0.9333,0.9333
-Decision Tree,0.9667,0.9697,0.9667,0.9666
+Model,RMSE,MAE,R2
+OLS,68528.4137,49164.3245,0.6416
+Ridge (L2),68528.4288,49164.3387,0.6416
+Lasso (L1),68534.4868,49170.1129,0.6416
