@@ -69,17 +69,6 @@ Implemented a reusable predict_sentiment() function for custom review prediction
 
 Technologies: Python, Pandas, Scikit-learn, NLTK, TF-IDF.
 
-Installation
-
-Clone the repository:
-
-git clone https://github.com/YOUR-USERNAME/Datheon_Python_Programming_Internship.git
-cd Datheon_Python_Programming_Internship
-
-Install the required dependencies:
-
-pip install -r requirements.txt
-
 Skills Demonstrated
 
 Python Programming
